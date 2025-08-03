@@ -6,7 +6,7 @@
     
     <!-- Repos -->
     <!-- Device -->
-    <project path="device/motorola/dubai" name="android_device_motorola_dubai" remote="akarshvn" revision="lineage-22.2" />
+    <project path="device/motorola/dubai" name="android_device_motorola_dubai" remote="akarshvn" revision="a16/remove-viperfx" />
 
     <!-- Device - Common -->
     <project path="device/motorola/sm7325-common" name="android_device_motorola_sm7325-common" remote="akarshvn" revision="lineage-22.2" />
